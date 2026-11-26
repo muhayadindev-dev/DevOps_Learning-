@@ -18,4 +18,4 @@ For a visual comparison, see the [architecture reference](zz-architecture.md).
 
 **Evidence boundaries:** Configured routing is not proof of a successful private-instance connection. ALB responses show working request distribution; ASG and instance captures show automatic capacity provisioning to meet desired capacity. A separate load-triggered scaling-policy event was not tested. A successful CloudFront response and invalidation do not make the public S3 website origin private or end-to-end HTTPS.
 
-**Cleanup:** Lab notes record removal of the NAT Gateway and ALB, release of the NAT Elastic IP, and scaling the ASG down to zero. These are historical actions, not a current billing audit. Stopped EC2 instances may still incur EBS storage costs.
+**Cleanup:** Removed the NAT Gateway and ALB, released the NAT Elastic IP, and scaled the Auto Scaling Group down to zero.
