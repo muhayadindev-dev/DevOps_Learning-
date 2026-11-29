@@ -21,11 +21,9 @@ jobs:
         run: npm ci 
       
       - name: run lint test
+        working-directory: cicd/task-1
         run:  npm run lint 
-     
 
-
-          
 
           
             
