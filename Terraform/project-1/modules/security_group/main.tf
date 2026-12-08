@@ -19,7 +19,7 @@ resource "aws_vpc_security_group_ingress_rule" "inbound_http" {
 resource "aws_vpc_security_group_egress_rule" "outbound_http" {
   security_group_id = aws_security_group.WordPress_sg.id
   cidr_ipv4         = "0.0.0.0/0"
-  ip_protocol       = "-1" 
+  ip_protocol       = "-1"
 }
 
 

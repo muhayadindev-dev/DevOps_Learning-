@@ -1,5 +1,5 @@
 variable "ami" {
-  type  = string
+  type        = string
   description = " ami id for the wordpress EC2 instance"
 }
 
@@ -9,5 +9,5 @@ variable "instance_type" {
 }
 
 variable "security_group_id" {
-    type = string 
+  type = string
 }
